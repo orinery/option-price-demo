@@ -1,0 +1,147 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+// 포트폴리오(orinery.com)와 같은 토큰
+:root {
+  --accent: #4f46e5;
+  --accent-strong: #4338ca;
+  --accent-soft: #eef0ff;
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --surface-2: #fafbfc;
+  --border: #e7e9ee;
+  --border-soft: #f0f1f4;
+  --ink: #15171c;
+  --ink-2: #4b5058;
+  --muted: #6b7280;
+  --muted-3: #9aa0aa;
+
+  --pos: #e07800; // 옵션가 + (추가금)
+  --pos-soft: #fff4e5;
+  --neg: #dc2626;
+  --neg-soft: #fdecec;
+  --ok: #059669;
+  --ok-soft: #e7f7f0;
+  --zero: #6b7280;
+  --zero-soft: #f1f2f4;
+  --warn: #b45309;
+  --warn-soft: #fff7e6;
+
+  --font: 'Pretendard', 'Noto Sans KR', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+  --radius: 12px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --accent: #6366f1;
+  --accent-strong: #818cf8;
+  --accent-soft: #1d1f3a;
+  --bg: #0d0e11;
+  --surface: #15171b;
+  --surface-2: #191b20;
+  --border: #23262c;
+  --border-soft: #20232a;
+  --ink: #eaecef;
+  --ink-2: #aeb3bc;
+  --muted: #9ba1ab;
+  --muted-3: #7e838d;
+
+  --pos: #ffa033;
+  --pos-soft: #2e2213;
+  --neg: #f87171;
+  --neg-soft: #2e1618;
+  --ok: #34d399;
+  --ok-soft: #12261f;
+  --zero: #9ba1ab;
+  --zero-soft: #20232a;
+  --warn: #fbbf24;
+  --warn-soft: #2a2312;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink-2);
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 200ms var(--ease), color 200ms var(--ease);
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 32px;
+
+  @media (max-width: 768px) {
+    padding: 0 16px;
+  }
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.num {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
